@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Fully Integer Training of a Small Reversible Byte-Level Transformer: a feasibility study"
+authors:
+  - family-names: Moulin
+    given-names: Samuel
+    affiliation: "Independent researcher, Paris"
+date-released: 2026-11-28
+version: "1.0"
+doi: 10.5281/zenodo.24673438
+repository-code: "https://github.com/SamuelMoulin/r4-integer-transformer"
+url: "https://doi.org/10.5281/zenodo.24673438"
+license: Apache-2.0
+keywords: [integer arithmetic, integer-only training, reversible networks, transformer, deterministic training]
