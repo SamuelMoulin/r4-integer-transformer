@@ -2,7 +2,7 @@
 
 Code, notebooks and results for the technical note *Fully Integer Training of a Small Reversible Byte-Level Transformer: a feasibility study* (Samuel Moulin, 2026).
 
-**Technical note:** version 1.1, [doi:10.5281/zenodo.24726310](https://doi.org/10.5281/zenodo.24726310) (Zenodo; version 1.0: [doi:10.5281/zenodo.24673438](https://doi.org/10.5281/zenodo.24673438)). This repository, release v1.1, is the code and data described in its §8. Release v1.0 is the code of note version 1.0.
+**Technical note:** version 1.1, [doi:10.5281/zenodo.24726533](https://doi.org/10.5281/zenodo.24726533) (Zenodo; version 1.0: [doi:10.5281/zenodo.24673438](https://doi.org/10.5281/zenodo.24673438)). This repository, release v1.1, is the code and data described in its §8. Release v1.0 is the code of note version 1.0.
 
 A 3.3M-parameter byte-level causal Transformer is trained from scratch with integer arithmetic only: initialization, constant tables, forward pass, loss, backpropagation and optimizer (Lion). In reversible mode, activations are rebuilt exactly during backpropagation, without stored side information. This is a small-scale feasibility study; the integer engine is a slow reference implementation (about 16× slower than BF16 on an A100).
 
