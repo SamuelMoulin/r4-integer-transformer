@@ -27,3 +27,19 @@ The code is published exactly as it ran, so identifiers and comments are in Fren
 | `ecarts`, `verifies` | exponent mismatches / exponents compared during reconstruction |
 | `ecretages`, `nuls` | 14-bit clippings / all-zero tensors |
 | `bit/octet` | bit/byte |
+| `r5_entier.py`, `r5_jumeau.py` | R5 engine and twin (note v1.1, §5.10): the R4 files plus options, all off by default |
+| `ALTERNER` | swap the roles of the two streams in odd blocks (R5b) |
+| `LION_SYM` | Lion momentum divisions truncated toward zero instead of rounded toward −∞ (the v1.0 erratum fix) |
+| `COEF_G` | per-block coefficient on the MLP branch output: n·2^−k in the integer engine, a float in the twin |
+| `ABLATION` | branches set to zero: evaluation only in the integer engine; also during training in the twin (R5d) |
+| `PLAN`, `PLAN_E`, `plan_to`, `rampe` | coefficient schedule as a function of the step (float twin / integer engine) |
+| `silence` | number of MLP neurons with no positive pre-activation on the probe batch, per block |
+| `marges` | maximum pre-activation of each neuron on the probe batch |
+| `partG`, `partF`, `rG`, `rF` | norm of a branch output relative to the stream it writes into / to its input |
+| `derive_zero`, `derives` | counts of zero-gradient weights: total, moved, moved up (`up` = MLP input weights; `neg`/`pos` = momentum in [−99, −1] / [1, 99]) |
+| `sortie_plateau` | first step where the 100-step moving average of the batch loss is below 3.30 bit/byte |
+| `retrait`, `sans_G1`, `sans_G23`, `sans_F23` | test loss without the named branches |
+| `graine`, `pas`, `pertes`, `courses` | seed, step, per-step batch losses, runs |
+| `mort` (G1) | block-1 MLP silent on at least 90 % of its neurons at the end of a run |
+| `bilan.json` | the pre-registered analysis written by the last cells of each notebook |
+
